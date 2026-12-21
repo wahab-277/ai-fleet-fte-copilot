@@ -1,3 +1,5 @@
 numpy
 pandas
-matplotlib
+matplotlib 
+scikit-learn
+joblib
