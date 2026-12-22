@@ -1,0 +1,7 @@
+70cc Fleet Maintenance Manual
+- Engine oil change interval: Every 3,000 km or 45 days (whichever comes first). Use 0.7L 20W-50 oil.
+- Brake pads inspection: Check every 5,000 km. Replace if pad thickness is under 2 mm.
+- Chain set maintenance: Clean, lubricate, and adjust slack every 1,500 km or after heavy rain.
+- Tire pressure check: Weekly cold check; replace if tread depth is worn or cracks appear.
+- Battery check: Inspect terminals monthly; replace if voltage drops below 12.2V under load.
+- Escalation rule: If repair cost exceeds 4,000 PKR or safety defect is detected, ground the bike for supervisor sign-off.
