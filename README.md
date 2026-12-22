@@ -1,4 +1,5 @@
 # AI-Powered Maintenance &amp; Operations FTE Copilot
+Live: https://ai-fleet-fte-copilot-kcf9749bernf2ququ2gsuw.streamlit.app/
 
 # AI Fleet Maintenance & FTE Copilot
 
