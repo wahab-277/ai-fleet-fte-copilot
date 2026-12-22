@@ -1,4 +1,3 @@
-# ai-fleet-fte-copilot
 # AI-Powered Maintenance &amp; Operations FTE Copilot
 
 # AI Fleet Maintenance & FTE Copilot
